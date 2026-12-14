@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T21:20:43.853396+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T13:53:28.496860+00:00",
   "method_version": "v0.3",
   "baseline": {
-    "observations": 30,
+    "observations": 10,
     "window_days": 90,
     "method": "same weekday + UTC hour, then same hour, robust median/MAD"
   },
   "metrics": {
     "activity": {
-      "value": 28.49403375250388,
+      "value": 29.430209104162802,
       "change": null
     },
     "volatility": {
@@ -17,71 +17,70 @@
       "change": null
     },
     "attention": {
-      "value": 100,
+      "value": 52.01337344694819,
       "change": null
     },
     "tension": {
-      "value": 49.58193312527148,
+      "value": 40.51079539302406,
       "change": null
     },
     "curiosity": {
-      "value": 68.27228379244075,
+      "value": 29.27307958061695,
       "change": null
     },
     "strangeness": {
-      "value": 48.56337103848743,
+      "value": 30.764292888181615,
       "change": null
     }
   },
   "conditions": [
     "QUIET",
-    "FOCUSED",
     "NOT UNUSUAL"
   ],
   "summary": {
     "change_24h": null,
-    "avg_7d": 32.39212067917152,
-    "avg_30d": 31.19363442557448
+    "avg_7d": 31.82635658833554,
+    "avg_30d": 31.061622804379418
   },
   "sensors": {
     "google_trends": {
       "status": "ok",
       "provider": "Google Trends Trending Now RSS",
-      "value": 48.49354710728372,
-      "display_value": "48.5 / 100",
+      "value": 16.8241965973535,
+      "display_value": "16.8 / 100",
       "detail": "Huomion keskittyminen 10 trendin liikennearvioista"
     },
     "wikipedia": {
       "status": "ok",
       "provider": "Wikimedia MediaWiki API",
-      "value": 7287.0,
-      "display_value": "7287 edits/h",
+      "value": 4844.0,
+      "display_value": "4844 edits/h",
       "detail": "English Wikipedia recent changes, last hour"
     },
     "news": {
       "status": "ok",
       "provider": "GDELT 2.0",
-      "value": 571.0,
-      "display_value": "571 uutista/15 min",
+      "value": 1188.0,
+      "display_value": "1 188 uutista/15 min",
       "detail": "Viimeisimmän GDELT GKG -erän tietuerivit"
     },
     "internet_traffic": {
       "status": "ok",
       "provider": "Cloudflare Radar API",
-      "value": 96.4889197547461,
-      "display_value": "96.5",
+      "value": 104.41961670725048,
+      "display_value": "104.4",
       "detail": "Radar-suhdeindeksi: sama UTC-tunti edellisinä päivinä = 100"
     },
     "conversation": {
       "status": "ok",
       "provider": "Hacker News + Mastodon + Bluesky",
-      "value": -1.3966442694778145,
+      "value": -1.058900893413074,
       "display_value": "3/3 lähdettä",
       "detail": "Jokainen lähde normalisoidaan omaan historiaansa",
       "components": {
         "mastodon": {
           "status": "ok",
-          "items_per_minute": 0.004150120867836386
+          "items_per_minute": 0.007120383161815271
         },
         "hacker_news": {
           "status": "ok",
@@ -89,21 +88,21 @@
         },
         "bluesky": {
           "status": "ok",
-          "items_per_minute": 1992.0
+          "items_per_minute": 2502.0
         }
       },
       "component_z": {
-        "mastodon": -0.7284774261921835,
-        "hacker_news": -0.5341253822412604,
-        "bluesky": -2.92733
+        "mastodon": -0.8226848673590715,
+        "hacker_news": -0.6064496310619684,
+        "bluesky": -1.7475681818181819
       }
     }
   },
   "sensor_z": {
-    "google_trends": 3.243071045779312,
-    "wikipedia": -0.7475240230621396,
-    "news": -1.450811320754717,
-    "internet_traffic": -1.184123997260022,
-    "conversation": -1.3966442694778145
+    "google_trends": 0.11185408038601054,
+    "wikipedia": -2.414845238095238,
+    "news": -0.6344872881355932,
+    "internet_traffic": -0.4628312238754719,
+    "conversation": -1.058900893413074
   }
 }
