@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:21:36.216977+00:00",
+  "method_version": "v0.3",
+  "baseline": {
+    "observations": 28,
+    "window_days": 90,
+    "method": "same weekday + UTC hour, then same hour, robust median/MAD"
+  },
+  "metrics": {
+    "activity": {
+      "value": 46.06694049939474,
+      "change": 11.517823100446186
+    },
+    "volatility": {
+      "value": 31.57159348342241,
+      "change": -15.478883145507652
+    },
+    "attention": {
+      "value": 100,
+      "change": 0
+    },
+    "tension": {
+      "value": 72.08210237742644,
+      "change": 8.861648219605016
+    },
+    "curiosity": {
+      "value": 63.77926196808511,
+      "change": -1.0532425832803085
+    },
+    "strangeness": {
+      "value": 37.84663281968182,
+      "change": -16.57842676632422
+    }
+  },
+  "conditions": [
+    "NORMAL",
+    "FOCUSED",
+    "NOT UNUSUAL"
+  ],
+  "summary": {
+    "change_24h": -16.57842676632422,
+    "avg_7d": 34.062384028887934,
+    "avg_30d": 31.46737939947509
+  },
+  "sensors": {
+    "google_trends": {
+      "status": "ok",
+      "provider": "Google Trends Trending Now RSS",
+      "value": 72.49616032500991,
+      "display_value": "72.5 / 100",
+      "detail": "Huomion keskittyminen 10 trendin liikennearvioista"
+    },
+    "wikipedia": {
+      "status": "ok",
+      "provider": "Wikimedia MediaWiki API",
+      "value": 5105.0,
+      "display_value": "5105 edits/h",
+      "detail": "English Wikipedia recent changes, last hour"
+    },
+    "news": {
+      "status": "ok",
+      "provider": "GDELT 2.0",
+      "value": 647.0,
+      "display_value": "647 uutista/15 min",
+      "detail": "Viimeisimmän GDELT GKG -erän tietuerivit"
+    },
+    "internet_traffic": {
+      "status": "ok",
+      "provider": "Cloudflare Radar API",
+      "value": 100.7322891874528,
+      "display_value": "100.7",
+      "detail": "Radar-suhdeindeksi: sama UTC-tunti edellisinä päivinä = 100"
+    },
+    "conversation": {
+      "status": "ok",
+      "provider": "Hacker News + Mastodon + Bluesky",
+      "value": 1.142230127617471,
+      "display_value": "3/3 lähdettä",
+      "detail": "Jokainen lähde normalisoidaan omaan historiaansa",
+      "components": {
+        "mastodon": {
+          "status": "ok",
+          "items_per_minute": 2.4761904761904763
+        },
+        "hacker_news": {
+          "status": "ok",
+          "items_per_minute": 30.0
+        },
+        "bluesky": {
+          "status": "ok",
+          "items_per_minute": 1302.0
+        }
+      },
+      "component_z": {
+        "mastodon": -0.1784023145666355,
+        "hacker_news": 4.6077278325541835,
+        "bluesky": -1.0026351351351352
+      }
+    }
+  },
+  "sensor_z": {
+    "google_trends": 2.9423661269643766,
+    "wikipedia": -1.246748670212766,
+    "news": -0.23965750915750916,
+    "internet_traffic": -0.5298371706039202,
+    "conversation": 1.142230127617471
+  }
+}
