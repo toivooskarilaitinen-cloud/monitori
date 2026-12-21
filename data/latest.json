@@ -1,109 +1,109 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T05:21:36.216977+00:00",
+  "generated_at": "2026-12-21T14:57:07.201929+00:00",
   "method_version": "v0.3",
   "baseline": {
-    "observations": 28,
+    "observations": 90,
     "window_days": 90,
     "method": "same weekday + UTC hour, then same hour, robust median/MAD"
   },
   "metrics": {
     "activity": {
-      "value": 46.06694049939474,
-      "change": 11.517823100446186
+      "value": 53.72712516921233,
+      "change": 26.786375169212327
     },
     "volatility": {
-      "value": 31.57159348342241,
-      "change": -15.478883145507652
+      "value": 75.16139909348826,
+      "change": 22.674416718749406
     },
     "attention": {
-      "value": 100,
-      "change": 0
+      "value": 55.40404283756172,
+      "change": 19.494109770483995
     },
     "tension": {
-      "value": 72.08210237742644,
-      "change": 8.861648219605016
+      "value": 61.958596968966106,
+      "change": 16.65528594660686
     },
     "curiosity": {
-      "value": 63.77926196808511,
-      "change": -1.0532425832803085
+      "value": 47.781258165495856,
+      "change": 25.944791631956992
     },
     "strangeness": {
-      "value": 37.84663281968182,
-      "change": -16.57842676632422
+      "value": 22.38344805434503,
+      "change": -53.77844965932869
     }
   },
   "conditions": [
     "NORMAL",
-    "FOCUSED",
+    "VOLATILE",
     "NOT UNUSUAL"
   ],
   "summary": {
-    "change_24h": -16.57842676632422,
-    "avg_7d": 34.062384028887934,
-    "avg_30d": 31.46737939947509
+    "change_24h": -53.77844965932869,
+    "avg_7d": 35.0741468762451,
+    "avg_30d": 31.332057364595396
   },
   "sensors": {
     "google_trends": {
       "status": "ok",
       "provider": "Google Trends Trending Now RSS",
-      "value": 72.49616032500991,
-      "display_value": "72.5 / 100",
+      "value": 25.61284868977177,
+      "display_value": "25.6 / 100",
       "detail": "Huomion keskittyminen 10 trendin liikennearvioista"
     },
     "wikipedia": {
       "status": "ok",
       "provider": "Wikimedia MediaWiki API",
-      "value": 5105.0,
-      "display_value": "5105 edits/h",
+      "value": 6611.0,
+      "display_value": "6611 edits/h",
       "detail": "English Wikipedia recent changes, last hour"
     },
     "news": {
       "status": "ok",
       "provider": "GDELT 2.0",
-      "value": 647.0,
-      "display_value": "647 uutista/15 min",
+      "value": 1078.0,
+      "display_value": "1 078 uutista/15 min",
       "detail": "Viimeisimmän GDELT GKG -erän tietuerivit"
     },
     "internet_traffic": {
       "status": "ok",
       "provider": "Cloudflare Radar API",
-      "value": 100.7322891874528,
-      "display_value": "100.7",
+      "value": 100.13888011432827,
+      "display_value": "100.1",
       "detail": "Radar-suhdeindeksi: sama UTC-tunti edellisinä päivinä = 100"
     },
     "conversation": {
       "status": "ok",
       "provider": "Hacker News + Mastodon + Bluesky",
-      "value": 1.142230127617471,
+      "value": 0.9571831401636017,
       "display_value": "3/3 lähdettä",
       "detail": "Jokainen lähde normalisoidaan omaan historiaansa",
       "components": {
         "mastodon": {
           "status": "ok",
-          "items_per_minute": 2.4761904761904763
+          "items_per_minute": 0.5741271794619354
         },
         "hacker_news": {
           "status": "ok",
-          "items_per_minute": 30.0
+          "items_per_minute": 54.0
         },
         "bluesky": {
           "status": "ok",
-          "items_per_minute": 1302.0
+          "items_per_minute": 2796.0
         }
       },
       "component_z": {
-        "mastodon": -0.1784023145666355,
-        "hacker_news": 4.6077278325541835,
-        "bluesky": -1.0026351351351352
+        "mastodon": -0.7029583193709587,
+        "hacker_news": 2.9817653156193398,
+        "bluesky": 0.5927424242424242
       }
     }
   },
   "sensor_z": {
-    "google_trends": 2.9423661269643766,
-    "wikipedia": -1.246748670212766,
-    "news": -0.23965750915750916,
-    "internet_traffic": -0.5298371706039202,
-    "conversation": 1.142230127617471
+    "google_trends": 0.30022460208676227,
+    "wikipedia": -0.5467514725872225,
+    "news": 0.7356917525773196,
+    "internet_traffic": -0.3178733825509584,
+    "conversation": 0.9571831401636017
   }
 }
